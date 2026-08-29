@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="นโยบายความเป็นส่วนตัวสำหรับแอปจัดการเพจเฟซบุ๊ก บันเทิง 24 ชั่วโมง — Privacy Policy for the Facebook Page app of บันเทิง 24 ชั่วโมง.">
+<meta name="robots" content="index, follow">
+<title>นโยบายความเป็นส่วนตัว บันเทิง 24 ชั่วโมง</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Sarabun:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --ground:#F6F5F9;
+    --surface:#FFFFFF;
+    --surface-2:#EEEBF4;
+    --ink:#1A1622;
+    --muted:#615A70;
+    --line:#E0DCEA;
+    --accent:#5A38A6;
+    --accent-ink:#4A2C8C;
+    --accent-soft:#EAE3F7;
+    --shadow:0 1px 2px rgba(26,22,34,.05), 0 10px 28px -18px rgba(26,22,34,.35);
+    --measure:64ch;
+    --step--1:.8125rem;
+    --step-0:1rem;
+    --step-1:1.1875rem;
+    --step-2:1.5rem;
+    --step-4:2.875rem;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --ground:#131020;
+      --surface:#1A1629;
+      --surface-2:#221D33;
+      --ink:#EAE6F4;
+      --muted:#A79EBC;
+      --line:#2E2743;
+      --accent:#B49BE8;
+      --accent-ink:#C9B7F0;
+      --accent-soft:#241C3B;
+      --shadow:0 1px 2px rgba(0,0,0,.45), 0 10px 28px -18px rgba(0,0,0,.85);
+    }
+  }
+  :root[data-theme="dark"]{
+    --ground:#131020;
+    --surface:#1A1629;
+    --surface-2:#221D33;
+    --ink:#EAE6F4;
+    --muted:#A79EBC;
+    --line:#2E2743;
+    --accent:#B49BE8;
+    --accent-ink:#C9B7F0;
+    --accent-soft:#241C3B;
+    --shadow:0 1px 2px rgba(0,0,0,.45), 0 10px 28px -18px rgba(0,0,0,.85);
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0;background:var(--ground);color:var(--ink);
+    font-family:"Sarabun","Segoe UI",system-ui,sans-serif;
+    font-size:var(--step-0);line-height:1.78;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:46rem;margin:0 auto;padding:clamp(2rem,6vw,4.5rem) clamp(1.15rem,5vw,2rem) 5rem}
+
+  header.masthead{display:flex;flex-direction:column;gap:1.25rem;padding-bottom:2rem;border-bottom:1px solid var(--line)}
+  .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:var(--step--1);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0}
+  h1{font-family:"Bai Jamjuree","Segoe UI",sans-serif;font-weight:700;font-size:var(--step-4);line-height:1.22;letter-spacing:-.015em;margin:0;text-wrap:balance}
+  .lede{margin:0;color:var(--muted);max-width:var(--measure);font-size:var(--step-1);line-height:1.7}
+  .facts{display:grid;gap:.75rem 2rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));margin:.5rem 0 0;padding:0}
+  .facts div{display:flex;flex-direction:column;gap:.15rem}
+  .facts dt{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .facts dd{margin:0;font-weight:600;line-height:1.5}
+  a{color:var(--accent-ink);text-underline-offset:3px;text-decoration-thickness:1px}
+  a:hover{color:var(--accent)}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+  nav.toc{margin:2.5rem 0 0;padding:1.5rem;background:var(--surface);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow)}
+  nav.toc h2{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 1rem}
+  nav.toc ol{margin:0;padding:0;list-style:none;display:grid;gap:.4rem 2rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));counter-reset:toc}
+  nav.toc li{counter-increment:toc;display:flex;gap:.6rem;align-items:baseline;font-size:.94rem}
+  nav.toc li::before{content:counter(toc,decimal-leading-zero);font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;color:var(--accent);flex:none}
+  nav.toc a{text-decoration:none;color:var(--ink)}
+  nav.toc a:hover{color:var(--accent-ink);text-decoration:underline}
+
+  main{counter-reset:sec}
+  section.clause{padding-top:2.75rem;scroll-margin-top:1.5rem}
+  section.clause h2{
+    counter-increment:sec;font-family:"Bai Jamjuree","Segoe UI",sans-serif;font-weight:600;
+    font-size:var(--step-2);line-height:1.4;margin:0 0 .9rem;display:flex;gap:.85rem;align-items:baseline;text-wrap:balance;
+  }
+  section.clause h2::before{content:counter(sec,decimal-leading-zero);font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;font-size:.8rem;color:var(--accent);flex:none;padding-top:.3rem}
+  .body{display:flex;flex-direction:column;gap:.9rem;max-width:var(--measure)}
+  .body p{margin:0}
+  .body ul{margin:0;padding-left:1.15rem;display:flex;flex-direction:column;gap:.5rem}
+  .body li::marker{color:var(--accent)}
+  strong{font-weight:600}
+  code{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.86em;background:var(--surface-2);padding:.1em .38em;border-radius:3px}
+
+  .en{margin-top:1.1rem;padding-left:1rem;border-left:2px solid var(--line);color:var(--muted);font-size:.92rem;line-height:1.7;max-width:var(--measure);display:flex;flex-direction:column;gap:.7rem}
+  .en::before{content:"EN";font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.68rem;letter-spacing:.16em;color:var(--accent)}
+  .en p{margin:0}
+
+  .scroller{overflow-x:auto;margin-top:.4rem;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+  table{border-collapse:collapse;width:100%;min-width:36rem;font-size:.9rem}
+  th,td{text-align:left;padding:.7rem .9rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.68rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:var(--surface-2)}
+  tbody tr:last-child td{border-bottom:none}
+  td code{background:transparent;padding:0;color:var(--accent-ink)}
+
+  .callout{margin-top:1rem;padding:1.25rem 1.4rem;background:var(--accent-soft);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px}
+  .callout ol{margin:.6rem 0 0;padding-left:1.25rem;display:flex;flex-direction:column;gap:.45rem}
+  .callout li::marker{color:var(--accent);font-variant-numeric:tabular-nums}
+  .callout p{margin:0}
+
+  footer{margin-top:4rem;padding-top:1.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;display:flex;flex-direction:column;gap:.35rem}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="eyebrow">Privacy Policy · Facebook Page App</p>
+    <h1>นโยบายความเป็นส่วนตัว<br>“บันเทิง 24 ชั่วโมง”</h1>
+    <p class="lede">นโยบายนี้อธิบายว่าแอปพลิเคชันที่ใช้จัดการเพจเฟซบุ๊ก “บันเทิง 24 ชั่วโมง” เก็บข้อมูลอะไร ใช้ทำอะไร เก็บไว้นานเท่าไร และคุณขอให้ลบข้อมูลได้อย่างไร</p>
+    <dl class="facts">
+      <div><dt>ผู้ดูแล / Operator</dt><dd>บุคคลธรรมดา (ไม่ใช่นิติบุคคล)</dd></div>
+      <div><dt>ติดต่อ / Contact</dt><dd><a href="mailto:kansangkrajang986@gmail.com">kansangkrajang986@gmail.com</a></dd></div>
+      <div><dt>เพจที่เกี่ยวข้อง</dt><dd>บันเทิง 24 ชั่วโมง</dd></div>
+      <div><dt>มีผลวันที่ / Effective</dt><dd>29 สิงหาคม 2569 (2026)</dd></div>
+    </dl>
+  </header>
+
+  <nav class="toc" aria-label="สารบัญ">
+    <h2>สารบัญ</h2>
+    <ol>
+      <li><a href="#scope">ขอบเขตของนโยบาย</a></li>
+      <li><a href="#collect">ข้อมูลที่เก็บรวบรวม</a></li>
+      <li><a href="#permissions">สิทธิ์ที่ขอจาก Meta</a></li>
+      <li><a href="#purpose">วัตถุประสงค์ในการใช้</a></li>
+      <li><a href="#sharing">การเปิดเผยต่อบุคคลที่สาม</a></li>
+      <li><a href="#retention">ระยะเวลาการเก็บรักษา</a></li>
+      <li><a href="#security">มาตรการรักษาความปลอดภัย</a></li>
+      <li><a href="#rights">สิทธิของเจ้าของข้อมูล</a></li>
+      <li><a href="#data-deletion">วิธีขอลบข้อมูล</a></li>
+      <li><a href="#children">ผู้เยาว์</a></li>
+      <li><a href="#changes">การแก้ไขนโยบาย</a></li>
+      <li><a href="#contact">ช่องทางติดต่อ</a></li>
+    </ol>
+  </nav>
+
+  <main>
+
+    <section class="clause" id="scope">
+      <h2>ขอบเขตของนโยบาย</h2>
+      <div class="body">
+        <p>แอปพลิเคชันนี้เป็นเครื่องมือส่วนบุคคลที่ผู้ดูแลเพจใช้จัดการเพจเฟซบุ๊ก “บันเทิง 24 ชั่วโมง” ของตนเองเท่านั้น ได้แก่ การตั้งเวลาโพสต์ การอ่านสถิติของเพจ และการอ่านคอมเมนต์เพื่อดูแลชุมชนผู้ติดตาม</p>
+        <p>แอปนี้ <strong>ไม่เปิดให้บุคคลทั่วไปสมัครใช้งาน</strong> และไม่ได้ให้บริการแก่เพจของผู้อื่น นโยบายฉบับนี้ครอบคลุมข้อมูลที่แอปได้รับผ่าน Facebook Graph API เท่านั้น</p>
+      </div>
+      <div class="en">
+        <p>This application is a personal tool used by the page owner to manage their own Facebook Page, “บันเทิง 24 ชั่วโมง” (Banterng 24 Hours) — scheduling posts, reading Page insights, and reading comments for community moderation. It is not offered to the public and does not serve third-party Pages. This policy covers only data received through the Facebook Graph API.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="collect">
+      <h2>ข้อมูลที่เก็บรวบรวม</h2>
+      <div class="body">
+        <p>แอปเข้าถึงและ/หรือจัดเก็บข้อมูลต่อไปนี้:</p>
+        <ul>
+          <li><strong>ข้อมูลระบุเพจ</strong> — Page ID, ชื่อเพจ และ Page Access Token ที่ Meta ออกให้</li>
+          <li><strong>เนื้อหาโพสต์</strong> — ข้อความ รูปภาพ วิดีโอ และเวลาที่กำหนดเผยแพร่ ซึ่งผู้ดูแลเพจเป็นผู้สร้างขึ้นเอง</li>
+          <li><strong>สถิติของเพจ</strong> — ตัวเลขภาพรวม เช่น ยอดการเข้าถึง ยอดการรับชม ยอดการมีส่วนร่วม จำนวนผู้ติดตาม ซึ่งเป็นข้อมูลรวม ไม่ระบุตัวบุคคล</li>
+          <li><strong>คอมเมนต์สาธารณะ</strong> — ข้อความคอมเมนต์ ชื่อที่แสดง และรหัสผู้ใช้แบบเฉพาะแอป (App-Scoped User ID) ของผู้ที่แสดงความคิดเห็นบนโพสต์ของเพจ</li>
+        </ul>
+        <p>แอป <strong>ไม่เก็บ</strong> อีเมล เบอร์โทรศัพท์ ที่อยู่ ข้อมูลการชำระเงิน ข้อความส่วนตัวใน Messenger หรือข้อมูลอ่อนไหวใด ๆ ของผู้ติดตาม และไม่มีการติดตามพฤติกรรมข้ามเว็บไซต์หรือใช้คุกกี้เพื่อการโฆษณา</p>
+      </div>
+      <div class="en">
+        <p>The app accesses and/or stores: Page identifiers (Page ID, Page name, Page Access Token); post content created by the page owner; aggregated, non-identifying Page insights; and public comments, including comment text, display name, and App-Scoped User ID. It does <strong>not</strong> collect email addresses, phone numbers, postal addresses, payment data, Messenger private conversations, or any sensitive personal data, and performs no cross-site tracking.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="permissions">
+      <h2>สิทธิ์ที่ขอจาก Meta</h2>
+      <div class="body">
+        <p>แอปขอสิทธิ์เท่าที่จำเป็นตามหลักการเก็บข้อมูลน้อยที่สุด (data minimisation) ดังนี้:</p>
+        <div class="scroller">
+          <table>
+            <thead>
+              <tr><th scope="col">Permission</th><th scope="col">ใช้ทำอะไร</th><th scope="col">Why it is needed</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>pages_show_list</code></td><td>ระบุว่าเพจใดที่ผู้ดูแลมีสิทธิ์จัดการ</td><td>Identify which Page the owner administers</td></tr>
+              <tr><td><code>pages_manage_posts</code></td><td>สร้าง แก้ไข และตั้งเวลาโพสต์ลงเพจ</td><td>Create, edit and schedule Page posts</td></tr>
+              <tr><td><code>pages_read_engagement</code></td><td>อ่านโพสต์และคอมเมนต์บนเพจ</td><td>Read Page posts and comments</td></tr>
+              <tr><td><code>pages_read_user_content</code></td><td>อ่านคอมเมนต์ของผู้ติดตามเพื่อดูแลชุมชน</td><td>Read follower comments for moderation</td></tr>
+              <tr><td><code>read_insights</code></td><td>ดูสถิติภาพรวมของเพจ</td><td>View aggregated Page insights</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="clause" id="purpose">
+      <h2>วัตถุประสงค์ในการใช้</h2>
+      <div class="body">
+        <ul>
+          <li>เผยแพร่และตั้งเวลาเนื้อหาบันเทิงของเพจตามแผนที่ผู้ดูแลกำหนด</li>
+          <li>วัดผลว่าเนื้อหาแบบใดได้รับความสนใจ เพื่อปรับปรุงคุณภาพเนื้อหาที่นำเสนอ</li>
+          <li>อ่านและตอบคอมเมนต์ รวมถึงคัดกรองข้อความที่ไม่เหมาะสมออกจากเพจ</li>
+        </ul>
+        <p>ข้อมูลจะไม่ถูกนำไปใช้เพื่อการโฆษณาแบบเจาะกลุ่ม การขายต่อ การประเมินเครดิต หรือวัตถุประสงค์อื่นนอกเหนือจากที่ระบุไว้ข้างต้น</p>
+      </div>
+      <div class="en">
+        <p>Data is used only to publish and schedule the Page's own content, to measure which content performs well, and to read and moderate comments. It is never used for targeted advertising, resale, credit assessment, or any purpose beyond those stated above.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="sharing">
+      <h2>การเปิดเผยต่อบุคคลที่สาม</h2>
+      <div class="body">
+        <p>ผู้ดูแลเพจ <strong>ไม่ขาย ไม่ให้เช่า และไม่แลกเปลี่ยน</strong> ข้อมูลที่ได้รับจาก Meta กับบุคคลที่สามใด ๆ</p>
+        <p>ข้อมูลอาจถูกเก็บบนผู้ให้บริการโครงสร้างพื้นฐานที่ใช้ในการทำงานของแอป (เช่น ผู้ให้บริการเซิร์ฟเวอร์หรือฐานข้อมูล) ซึ่งประมวลผลข้อมูลตามคำสั่งของผู้ดูแลเพจเท่านั้น และอาจเปิดเผยข้อมูลเมื่อมีคำสั่งที่ชอบด้วยกฎหมายจากหน่วยงานรัฐ</p>
+      </div>
+      <div class="en">
+        <p>Data received from Meta is never sold, rented, or traded. It may be stored with infrastructure providers that process it solely on the page owner's instructions, and may be disclosed where required by a lawful government request.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="retention">
+      <h2>ระยะเวลาการเก็บรักษา</h2>
+      <div class="body">
+        <ul>
+          <li><strong>Access Token</strong> — เก็บไว้เท่าที่แอปยังเชื่อมต่อกับเพจ และลบทันทีเมื่อยกเลิกการเชื่อมต่อ</li>
+          <li><strong>เนื้อหาโพสต์และสถิติ</strong> — เก็บไม่เกิน 24 เดือน เพื่อเปรียบเทียบผลย้อนหลัง</li>
+          <li><strong>ข้อมูลคอมเมนต์</strong> — เก็บไม่เกิน 90 วัน แล้วลบโดยอัตโนมัติ</li>
+        </ul>
+        <p>เมื่อครบกำหนดหรือเมื่อได้รับคำขอให้ลบ ข้อมูลจะถูกลบออกจากระบบและสำรองข้อมูลภายใน 30 วัน</p>
+      </div>
+      <div class="en">
+        <p>Access tokens are kept only while the app remains connected and deleted on disconnection. Post content and insights are kept for up to 24 months; comment data for up to 90 days. On expiry or on a deletion request, data is removed from live systems and backups within 30 days.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="security">
+      <h2>มาตรการรักษาความปลอดภัย</h2>
+      <div class="body">
+        <p>การรับส่งข้อมูลทั้งหมดใช้การเข้ารหัส HTTPS/TLS ส่วน Access Token จัดเก็บในรูปแบบเข้ารหัสและไม่ถูกเขียนลงบันทึกการทำงาน (log) การเข้าถึงระบบจำกัดเฉพาะผู้ดูแลเพจ และมีการเปิดใช้การยืนยันตัวตนสองชั้นกับบัญชีที่เกี่ยวข้อง</p>
+        <p>หากเกิดเหตุข้อมูลรั่วไหลที่มีความเสี่ยงต่อผู้ใช้ ผู้ดูแลจะแจ้งผู้ที่ได้รับผลกระทบและหน่วยงานที่เกี่ยวข้องภายใน 72 ชั่วโมงนับจากทราบเหตุ</p>
+      </div>
+      <div class="en">
+        <p>All transfers use HTTPS/TLS. Access tokens are stored encrypted and never written to logs. System access is limited to the page owner, with two-factor authentication enabled. In the event of a breach posing risk to users, affected individuals and the relevant authority will be notified within 72 hours of discovery.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="rights">
+      <h2>สิทธิของเจ้าของข้อมูล</h2>
+      <div class="body">
+        <p>ภายใต้ พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA) และ GDPR คุณมีสิทธิขอเข้าถึงสำเนาข้อมูลของคุณ ขอแก้ไขให้ถูกต้อง ขอลบ ขอให้ระงับการใช้ คัดค้านการประมวลผล และขอให้โอนย้ายข้อมูล</p>
+        <p>ส่งคำขอมาที่ <a href="mailto:kansangkrajang986@gmail.com">kansangkrajang986@gmail.com</a> ผู้ดูแลจะตอบกลับภายใน 30 วัน โดยไม่มีค่าใช้จ่าย</p>
+      </div>
+      <div class="en">
+        <p>Under Thailand's PDPA (B.E. 2562) and the GDPR you may request access, rectification, erasure, restriction, objection, and portability of your data. Send requests to kansangkrajang986@gmail.com; they are answered within 30 days at no cost.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="data-deletion">
+      <h2>วิธีขอลบข้อมูล</h2>
+      <div class="body">
+        <p>คุณสามารถขอให้ลบข้อมูลทั้งหมดที่แอปนี้เก็บไว้เกี่ยวกับคุณได้ตลอดเวลา โดยไม่ต้องให้เหตุผล</p>
+        <div class="callout">
+          <p><strong>ขั้นตอนการขอลบข้อมูล / Data deletion steps</strong></p>
+          <ol>
+            <li>ส่งอีเมลถึง <a href="mailto:kansangkrajang986@gmail.com?subject=Data%20Deletion%20Request">kansangkrajang986@gmail.com</a> โดยตั้งหัวข้อว่า <code>Data Deletion Request</code></li>
+            <li>ระบุชื่อบัญชีเฟซบุ๊กที่ใช้คอมเมนต์ หรือลิงก์ของคอมเมนต์ เพื่อให้ค้นหาข้อมูลได้ถูกต้อง</li>
+            <li>ผู้ดูแลจะยืนยันการรับคำขอภายใน 7 วัน และลบข้อมูลออกจากระบบและสำรองข้อมูลภายใน 30 วัน แล้วแจ้งผลกลับทางอีเมล</li>
+          </ol>
+        </div>
+        <p>อีกช่องทางหนึ่ง คุณสามารถถอนสิทธิ์แอปได้ด้วยตนเองที่ <strong>Facebook → การตั้งค่าและความเป็นส่วนตัว → การตั้งค่า → แอปและเว็บไซต์</strong> แล้วลบแอปออก ซึ่งจะทำให้แอปหยุดเข้าถึงข้อมูลของคุณทันที</p>
+      </div>
+      <div class="en">
+        <p>To request deletion of all data held about you, email <strong>kansangkrajang986@gmail.com</strong> with the subject <code>Data Deletion Request</code> and include the Facebook account name or comment link so the record can be located. Receipt is confirmed within 7 days and the data is erased from live systems and backups within 30 days, with confirmation sent by email.</p>
+        <p>You may also revoke access yourself at <strong>Facebook → Settings &amp; Privacy → Settings → Apps and Websites</strong>, which immediately stops all access.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="children">
+      <h2>ผู้เยาว์</h2>
+      <div class="body">
+        <p>แอปนี้ไม่ได้มุ่งให้บริการแก่ผู้ที่มีอายุต่ำกว่า 13 ปี และไม่มีเจตนาเก็บข้อมูลของผู้เยาว์ หากพบว่ามีการเก็บข้อมูลดังกล่าวโดยไม่ตั้งใจ ผู้ดูแลจะลบข้อมูลนั้นทันทีที่ทราบ</p>
+      </div>
+      <div class="en">
+        <p>The app is not directed at anyone under 13 and does not knowingly collect their data. Any such data found is deleted promptly.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="changes">
+      <h2>การแก้ไขนโยบาย</h2>
+      <div class="body">
+        <p>หากมีการแก้ไขนโยบายฉบับนี้ ผู้ดูแลจะปรับปรุงเนื้อหาบนหน้านี้พร้อมระบุวันที่มีผลใหม่ การใช้งานต่อไปหลังวันที่ดังกล่าวถือว่ายอมรับนโยบายฉบับปรับปรุง</p>
+      </div>
+      <div class="en">
+        <p>Changes are published on this page with a new effective date. Continued use after that date constitutes acceptance.</p>
+      </div>
+    </section>
+
+    <section class="clause" id="contact">
+      <h2>ช่องทางติดต่อ</h2>
+      <div class="body">
+        <p>คำถาม คำขอใช้สิทธิ หรือข้อร้องเรียนเกี่ยวกับข้อมูลส่วนบุคคล ติดต่อได้ที่ <a href="mailto:kansangkrajang986@gmail.com">kansangkrajang986@gmail.com</a></p>
+        <p>หากไม่ได้รับการแก้ไขที่น่าพอใจ คุณมีสิทธิร้องเรียนต่อสำนักงานคณะกรรมการคุ้มครองข้อมูลส่วนบุคคล (สคส.) ของประเทศไทย</p>
+      </div>
+      <div class="en">
+        <p>For questions, rights requests, or complaints, contact kansangkrajang986@gmail.com. You may also lodge a complaint with Thailand's Personal Data Protection Committee (PDPC).</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>นโยบายนี้จัดทำขึ้นเพื่อการใช้งาน Facebook Graph API กับเพจ “บันเทิง 24 ชั่วโมง” และเป็นไปตาม Meta Platform Terms และ Developer Policies</p>
+    <p>ปรับปรุงล่าสุด 29 สิงหาคม 2026 · Last updated 29 August 2026</p>
+  </footer>
+
+</div>
+</body>
+</html>
